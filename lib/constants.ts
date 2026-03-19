@@ -11,6 +11,7 @@ export const SITE_CONFIG: SiteConfig = {
 export const NAV_LINKS: NavLink[] = [
   { label: '홈', href: '/' },
   { label: '기능', href: '/#features' },
+  { label: '기술 스택', href: '/tech-stack' },
   { label: '대시보드', href: '/dashboard' },
 ]
 
